@@ -20,7 +20,7 @@
 
 ## 🧐 Tentang Proyek
 
-Proyek ini merupakan dashborard analitik e-commerce yang memantau kinerja penjualan serta perilaku pelanggan pada periode 1 Juli 2017 hingga 31 Juli 2022. Dari sisi kinerja penjualan, dasbor ini menampilkan total pendapatan bersih sebesar Rp2,744 miliar dari 7.511 transaksi dengan rata-rata nilai pesanan Rp365.276, tingkat keberhasilan 95,0%, total promo Rp16,99 juta, tren pendapatan bulanan, proporsi metode pembayaran (terbesar Credit Card 31,8% dan Gopay 24,6%), rentang harga produk, serta rincian penggunaan kode promo. Sementara itu, dari sisi perilaku pelanggan, dasbor ini menyajikan data 261 pelanggan unik dengan rata-rata usia 30 tahun dan rata-rata belanja Rp11 juta, dominasi pelanggan perempuan (71,3%) dan kelompok usia 20–30 tahun, peta sebaran lokasi di Indonesia, filter interaktif (jenis kelamin dan lokasi), serta daftar pelanggan paling loyal.
+Proyek ini merupakan dashboard analitik e-commerce yang memantau kinerja penjualan serta perilaku pelanggan pada periode 1 Juli 2017 hingga 31 Juli 2022. Dari sisi kinerja penjualan, dasbor ini menampilkan total pendapatan bersih sebesar Rp2,744 miliar dari 7.511 transaksi dengan rata-rata nilai pesanan Rp365.276, tingkat keberhasilan 95,0%, total promo Rp16,99 juta, tren pendapatan bulanan, proporsi metode pembayaran (terbesar Credit Card 31,8% dan Gopay 24,6%), rentang harga produk, serta rincian penggunaan kode promo. Sementara itu, dari sisi perilaku pelanggan, dasbor ini menyajikan data 261 pelanggan unik dengan rata-rata usia 30 tahun dan rata-rata belanja Rp11 juta, dominasi pelanggan perempuan (71,3%) dan kelompok usia 20–30 tahun, peta sebaran lokasi di Indonesia, filter interaktif (jenis kelamin dan lokasi), serta daftar pelanggan paling loyal.
 
 ---
 
